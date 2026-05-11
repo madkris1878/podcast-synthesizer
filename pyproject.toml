@@ -1,0 +1,17 @@
+[project]
+name = "podcast-transcriber"
+version = "0.1.0"
+description = "Local podcast download and transcription CLI."
+requires-python = ">=3.11"
+dependencies = [
+  "feedparser",
+  "requests",
+  "faster-whisper",
+  "tqdm",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
